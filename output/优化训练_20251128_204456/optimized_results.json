@@ -1,0 +1,18 @@
+{
+  "test_accuracy": 0.9766450382393089,
+  "test_f1": 0.976988411297603,
+  "test_recall": 0.9920676494799072,
+  "training_time": 32503.771597146988,
+  "best_val_accuracy": 0.9769437899697072,
+  "final_val_accuracy": 0.9768502935786678,
+  "parameters": {
+    "batch_size": 32,
+    "epochs": 100,
+    "epsilon": 0.02,
+    "learning_rate": 0.0005,
+    "d_model": 128,
+    "nhead": 8,
+    "num_layers": 3,
+    "dropout": 0.2
+  }
+}
